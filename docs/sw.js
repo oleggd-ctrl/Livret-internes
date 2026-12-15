@@ -3,7 +3,7 @@
    Ce fichier est un MODÈLE : build.mjs y inscrit la version et la liste des fichiers
    (la version change dès que le contenu change, ce qui force la mise à jour). */
 
-const VERSION = 'protocoles-950a7bc794';
+const VERSION = 'protocoles-7d8c6c33b1';
 const ASSETS = [
   "./",
   "./index.html",
@@ -13,7 +13,18 @@ const ASSETS = [
   "./icon-192.png",
   "./icon-512.png",
   "./icon-maskable.png",
-  "./protocoles.json"
+  "./protocoles.json",
+  "./images/infectiologie-1.png",
+  "./images/infectiologie-2.png",
+  "./images/infectiologie-3.png",
+  "./images/infectiologie-4.png",
+  "./images/infectiologie-5.png",
+  "./images/infectiologie-6.png",
+  "./images/infectiologie-7.png",
+  "./images/infectiologie-8.png",
+  "./images/respiratoire-1.png",
+  "./images/respiratoire-2.png",
+  "./images/respiratoire-3.png"
 ];
 
 self.addEventListener('install', e => {
