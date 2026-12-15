@@ -1,0 +1,14 @@
+# Protocoles en cours de rédaction : JAMAIS publiés (le dépôt est public)
+brouillons/
+# Aperçu local et fichier autonome
+.preview/
+fichier-autonome/
+# Documents sources : ne jamais les mettre dans le dépôt
+*.docx
+*.doc
+*.odt
+*.pdf
+~$*
+# Divers
+node_modules/
+.DS_Store

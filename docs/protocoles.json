@@ -1,0 +1,50 @@
+{
+ "mode": "publication",
+ "version": "950a7bc794",
+ "date_contenu": "2026-04-01",
+ "protocoles": [
+  {
+   "id": "choc-septique",
+   "titre": "Prise en charge initiale du choc septique",
+   "categorie": "Hémodynamique",
+   "resume": "Remplissage, vasopresseurs, monitorage",
+   "version": "3.1",
+   "statut": "valide",
+   "valide_le": "2026-03-01",
+   "valide_par": [
+    "Validateur fictif (démonstration)"
+   ],
+   "revoir_avant": "2027-03-01",
+   "mots_cles": [
+    "sepsis",
+    "noradrénaline",
+    "remplissage",
+    "démonstration"
+   ],
+   "demo": true,
+   "html": "<h2>Objet et champ d'application</h2>\n<p>Ce paragraphe est un texte de remplissage destiné à montrer la mise en page de l'application. Il ne contient aucune information clinique et sera remplacé par le contenu réel du livret du service.</p>\n<h2>Conduite à tenir</h2>\n<p>Le texte définitif reprendra les éléments validés par les référents du service, avec la même structure : indications, conduite à tenir, points de vigilance et références internes.</p>\n<ul>\n<li>Premier élément de liste, texte d'exemple sans portée médicale.</li>\n<li>Deuxième élément, destiné à montrer la lisibilité des énumérations.</li>\n<li>Troisième élément, qui sera remplacé par le contenu réel du protocole.</li>\n<li>Quatrième élément d'exemple (mot de test pour la recherche : noradrénaline).</li>\n</ul>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th style=\"text-align:left\">Colonne d'exemple</th>\n<th style=\"text-align:center\">Valeur A</th>\n<th style=\"text-align:center\">Valeur B</th>\n<th style=\"text-align:center\">Valeur C</th>\n<th style=\"text-align:left\">Commentaire de remplissage</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align:left\">Ligne un</td>\n<td style=\"text-align:center\">—</td>\n<td style=\"text-align:center\">—</td>\n<td style=\"text-align:center\">—</td>\n<td style=\"text-align:left\">Tableau factice pour vérifier le défilement horizontal sur téléphone</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Ligne deux</td>\n<td style=\"text-align:center\">—</td>\n<td style=\"text-align:center\">—</td>\n<td style=\"text-align:center\">—</td>\n<td style=\"text-align:left\">Aucune valeur médicale</td>\n</tr>\n</tbody>\n</table></div>\n<h2>Points de vigilance</h2>\n<p>Chaque paragraphe conserve une longueur réaliste afin de vérifier le confort de lecture sur un écran de téléphone, en particulier la taille de police et les marges.</p>\n<ul>\n<li>Premier élément de liste, texte d'exemple sans portée médicale.</li>\n<li>Deuxième élément, destiné à montrer la lisibilité des énumérations.</li>\n<li>Troisième élément, qui sera remplacé par le contenu réel du protocole.</li>\n</ul>\n<h2>Références internes</h2>\n<p>Renvoi vers les autres chapitres du livret, ajouté lors de la mise en forme du contenu réel.</p>\n",
+   "texte": "Prise en charge initiale du choc septique · Hémodynamique · sepsis · noradrénaline · remplissage · démonstration · Objet et champ d'application Ce paragraphe est un texte de remplissage destiné à montrer la mise en page de l'application. Il ne contient aucune information clinique et sera remplacé par le contenu réel du livret du service. Conduite à tenir Le texte définitif reprendra les éléments validés par les référents du service, avec la même structure : indications, conduite à tenir, points de vigilance et références internes. Premier élément de liste, texte d'exemple sans portée médicale. Deuxième élément, destiné à montrer la lisibilité des énumérations. Troisième élément, qui sera remplacé par le contenu réel du protocole. Quatrième élément d'exemple (mot de test pour la recherche : noradrénaline). Colonne d'exemple Valeur A Valeur B Valeur C Commentaire de remplissage Ligne un — — — Tableau factice pour vérifier le défilement horizontal sur téléphone Ligne deux — — — Aucune valeur médicale Points de vigilance Chaque paragraphe conserve une longueur réaliste afin de vérifier le confort de lecture sur un écran de téléphone, en particulier la taille de police et les marges. Premier élément de liste, texte d'exemple sans portée médicale. Deuxième élément, destiné à montrer la lisibilité des énumérations. Troisième élément, qui sera remplacé par le contenu réel du protocole. Références internes Renvoi vers les autres chapitres du livret, ajouté lors de la mise en forme du contenu réel."
+  },
+  {
+   "id": "sdra",
+   "titre": "SDRA — réglages ventilatoires",
+   "categorie": "Ventilation",
+   "resume": "Volume courant, PEP, décubitus ventral",
+   "version": "4.0",
+   "statut": "valide",
+   "valide_le": "2026-04-01",
+   "valide_par": [
+    "Validateur fictif (démonstration)"
+   ],
+   "revoir_avant": "2026-12-01",
+   "mots_cles": [
+    "ventilation",
+    "PEP",
+    "démonstration"
+   ],
+   "demo": true,
+   "html": "<h2>Objet et champ d'application</h2>\n<p>Ce paragraphe est un texte de remplissage destiné à montrer la mise en page de l'application. Il ne contient aucune information clinique et sera remplacé par le contenu réel du livret du service.</p>\n<h2>Conduite à tenir</h2>\n<p>Le texte définitif reprendra les éléments validés par les référents du service, avec la même structure : indications, conduite à tenir, points de vigilance et références internes.</p>\n<ul>\n<li>Premier élément de liste, texte d'exemple sans portée médicale.</li>\n<li>Deuxième élément, destiné à montrer la lisibilité des énumérations.</li>\n<li>Troisième élément, qui sera remplacé par le contenu réel du protocole.</li>\n<li>Quatrième élément d'exemple.</li>\n</ul>\n<h2>Points de vigilance</h2>\n<p>Chaque paragraphe conserve une longueur réaliste afin de vérifier le confort de lecture sur un écran de téléphone, en particulier la taille de police et les marges.</p>\n<ul>\n<li>Premier élément de liste, texte d'exemple sans portée médicale.</li>\n<li>Deuxième élément, destiné à montrer la lisibilité des énumérations.</li>\n<li>Troisième élément, qui sera remplacé par le contenu réel du protocole.</li>\n</ul>\n<h2>Références internes</h2>\n<p>Renvoi vers les autres chapitres du livret, ajouté lors de la mise en forme du contenu réel.</p>\n",
+   "texte": "SDRA — réglages ventilatoires · Ventilation · ventilation · PEP · démonstration · Objet et champ d'application Ce paragraphe est un texte de remplissage destiné à montrer la mise en page de l'application. Il ne contient aucune information clinique et sera remplacé par le contenu réel du livret du service. Conduite à tenir Le texte définitif reprendra les éléments validés par les référents du service, avec la même structure : indications, conduite à tenir, points de vigilance et références internes. Premier élément de liste, texte d'exemple sans portée médicale. Deuxième élément, destiné à montrer la lisibilité des énumérations. Troisième élément, qui sera remplacé par le contenu réel du protocole. Quatrième élément d'exemple. Points de vigilance Chaque paragraphe conserve une longueur réaliste afin de vérifier le confort de lecture sur un écran de téléphone, en particulier la taille de police et les marges. Premier élément de liste, texte d'exemple sans portée médicale. Deuxième élément, destiné à montrer la lisibilité des énumérations. Troisième élément, qui sera remplacé par le contenu réel du protocole. Références internes Renvoi vers les autres chapitres du livret, ajouté lors de la mise en forme du contenu réel."
+  }
+ ]
+}

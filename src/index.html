@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protocoles — Réanimation</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#14484a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Protocoles">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="bar">
+      <div class="mark">P</div>
+      <div class="brand">Protocoles</div>
+      <div class="net" id="net">hors ligne OK</div>
+    </div>
+    <div class="searchrow">
+      <svg class="mag" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input type="search" id="q" placeholder="Rechercher un protocole, un mot…" autocomplete="off" enterkeyhint="search">
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="home">
+    <div id="banners"></div>
+    <div class="updated" id="updated">Chargement du livret…</div>
+    <div id="list"></div>
+  </div>
+
+  <div id="results" class="hidden">
+    <div id="rlist"></div>
+  </div>
+
+  <div id="doc" class="hidden">
+    <button class="back" id="back">← Retour</button>
+    <article id="article"></article>
+  </div>
+
+  <footer id="footer"></footer>
+</main>
+
+<!--DONNEES_INTEGREES-->
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "livret-protocoles",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Livret des protocoles du service de réanimation (PWA hors ligne)",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs publication",
+    "preview": "node build.mjs apercu && node build.mjs servir .preview",
+    "build:fichier": "node build.mjs fichier",
+    "verifier-publication": "node build.mjs servir docs",
+    "convertir": "node outils/convertir-word.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "js-yaml": "5.6.0",
+    "markdown-it": "15.1.0"
+  }
+}
